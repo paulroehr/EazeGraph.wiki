@@ -9,8 +9,6 @@
     <attr name="egBarWidth"           format="dimension" />
     <attr name="egBarMargin"          format="dimension" />
     <attr name="egFixedBarWidth"      format="boolean"/>
-    <attr name="egBottomAxisColor"    format="color" />
-    <attr name="egBottomAxisStroke"   format="dimension" />
 
 ### Pie Chart
     <attr name="egInnerPadding"           format="float"/>
