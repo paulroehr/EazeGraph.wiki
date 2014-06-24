@@ -6,7 +6,6 @@
     <attr name="egLegendTextSize" format="dimension"/>
 
 ### Bar Charts
-    <attr name="egBarOutline"         format="boolean"/>
     <attr name="egBarWidth"           format="dimension" />
     <attr name="egBarMargin"          format="dimension" />
     <attr name="egFixedBarWidth"      format="boolean"/>
