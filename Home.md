@@ -38,3 +38,4 @@
     <attr name="egStandardValueIndicatorHeight" format="dimension"/>
     <attr name="egStandardValueColor"           format="color"/>
     <attr name="egXAxisStroke"                  format="dimension"/>
+    <attr name="egShowDecimal"                  format="boolean"/>
