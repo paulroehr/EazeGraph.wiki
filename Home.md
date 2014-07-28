@@ -10,6 +10,9 @@
     <attr name="egBarMargin"          format="dimension" />
     <attr name="egFixedBarWidth"      format="boolean"/>
 
+### Bar Chart
+    <attr name="egShowValues" format="boolean"/>
+
 ### Pie Chart
     <attr name="egInnerPadding"           format="float"/>
     <attr name="egInnerPaddingOutline"    format="float"/>
