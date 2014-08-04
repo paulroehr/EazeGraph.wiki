@@ -25,6 +25,7 @@
     <attr name="egValueTextColor"         format="color"/>
     <attr name="egUseCustomInnerValue"    format="boolean"/>
     <attr name="egOpenClockwise"          format="boolean"/>
+    <attr name="egInnerPaddingColor"      format="color"/>
 
 ### ValueLineChart
     <attr name="egCurveSmoothness"              format="float"/>
