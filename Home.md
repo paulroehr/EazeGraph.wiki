@@ -4,6 +4,7 @@
     <attr name="egAnimationTime"  format="integer"/>
     <attr name="egLegendHeight"   format="dimension" />
     <attr name="egLegendTextSize" format="dimension"/>
+    <attr name="egShowDecimal"    format="boolean"/>
 
 ### Bar Charts
     <attr name="egBarWidth"           format="dimension" />
@@ -42,4 +43,3 @@
     <attr name="egStandardValueIndicatorHeight" format="dimension"/>
     <attr name="egStandardValueColor"           format="color"/>
     <attr name="egXAxisStroke"                  format="dimension"/>
-    <attr name="egShowDecimal"                  format="boolean"/>
