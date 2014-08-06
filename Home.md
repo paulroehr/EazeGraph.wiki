@@ -27,6 +27,7 @@
     <attr name="egUseCustomInnerValue"    format="boolean"/>
     <attr name="egOpenClockwise"          format="boolean"/>
     <attr name="egInnerPaddingColor"      format="color"/>
+    <attr name="egInnerValueUnit"         format="string"/>
 
 ### ValueLineChart
     <attr name="egCurveSmoothness"              format="float"/>
@@ -35,10 +36,15 @@
     <attr name="egLineStroke"                   format="dimension"/>
     <attr name="egShowValueIndicator"           format="boolean"/>
     <attr name="egIndicatorWidth"               format="dimension"/>
-    <attr name="egIndicatorColor"               format="color"/>
+    <attr name="egIndicatorLineColor"           format="color"/>
+    <attr name="egIndicatorTextColor"           format="color"/>
     <attr name="egIndicatorTextSize"            format="dimension"/>
     <attr name="egIndicatorLeftPadding"         format="dimension"/>
     <attr name="egIndicatorTopPadding"          format="dimension"/>
+    <attr name="egActivateIndicatorShadow"      format="boolean"/>
+    <attr name="egIndicatorShadowStrength"      format="dimension"/>
+    <attr name="egIndicatorShadowColor"         format="color"/>
+    <attr name="egIndicatorTextUnit"            format="string"/>
     <attr name="egShowStandardValue"            format="boolean"/>
     <attr name="egStandardValueIndicatorHeight" format="dimension"/>
     <attr name="egStandardValueColor"           format="color"/>
