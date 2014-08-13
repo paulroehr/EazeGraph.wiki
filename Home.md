@@ -47,7 +47,5 @@
     <attr name="egIndicatorShadowColor"         format="color"/>
     <attr name="egIndicatorTextUnit"            format="string"/>
     <attr name="egShowStandardValue"            format="boolean"/>
-    <attr name="egStandardValueIndicatorHeight" format="dimension"/>
-    <attr name="egStandardValueColor"           format="color"/>
     <attr name="egXAxisStroke"                  format="dimension"/>
     <attr name="egShowLegendBeneathIndicator"   format="boolean"/>
