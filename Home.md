@@ -11,6 +11,8 @@
     <attr name="egBarWidth"           format="dimension" />
     <attr name="egBarMargin"          format="dimension" />
     <attr name="egFixedBarWidth"      format="boolean"/>
+    <attr name="egEnableScroll"       format="boolean"/>
+    <attr name="egVisibleBars"        format="integer"/>
 
 ### Bar Chart
     <attr name="egShowValues" format="boolean"/>
@@ -49,3 +51,5 @@
     <attr name="egShowStandardValue"            format="boolean"/>
     <attr name="egXAxisStroke"                  format="dimension"/>
     <attr name="egShowLegendBeneathIndicator"   format="boolean"/>
+    <attr name="egUseDynamicScaling"            format="boolean"/>
+    <attr name="egScalingFactor"                format="float"/>
