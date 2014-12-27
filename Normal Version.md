@@ -31,6 +31,7 @@
 ```
 
 ### Pie Chart
+```XML
     <attr name="egInnerPadding"           format="float"/>
     <attr name="egInnerPaddingOutline"    format="float"/>
     <attr name="egUseInnerPadding"        format="boolean"/>
