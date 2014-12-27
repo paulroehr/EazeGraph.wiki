@@ -1,5 +1,3 @@
-# Normal Version 
-
 ### Every Chart:
     <attr name="egAnimationTime"  format="integer"/>
     <attr name="egLegendColor"    format="color" />
