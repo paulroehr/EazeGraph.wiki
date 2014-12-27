@@ -1,11 +1,12 @@
-# Available attributes
+# Available attributes for normal version
 
 ### Every Chart:
     <attr name="egAnimationTime"  format="integer"/>
+    <attr name="egLegendColor"    format="color" />
     <attr name="egLegendHeight"   format="dimension" />
     <attr name="egLegendTextSize" format="dimension"/>
     <attr name="egShowDecimal"    format="boolean"/>
-    <attr name="egLegendColor"   format="color" />
+    <attr name="egEmptyDataText"  format="string"/>
 
 ### Bar Charts
     <attr name="egBarWidth"           format="dimension" />
@@ -16,6 +17,12 @@
 
 ### Bar Chart
     <attr name="egShowValues" format="boolean"/>
+
+### Stacked Bar Chart
+    <attr name="egDrawValues"          format="boolean" />
+    <attr name="egBarTextSize"         format="dimension" />
+    <attr name="egShowSeparators"      format="boolean"/>
+    <attr name="egSeparatorWidth"      format="dimension"/>
 
 ### Pie Chart
     <attr name="egInnerPadding"           format="float"/>
@@ -44,12 +51,14 @@
     <attr name="egIndicatorTextSize"            format="dimension"/>
     <attr name="egIndicatorLeftPadding"         format="dimension"/>
     <attr name="egIndicatorTopPadding"          format="dimension"/>
+    <attr name="egShowStandardValue"            format="boolean"/>
+    <attr name="egXAxisStroke"                  format="dimension"/>
     <attr name="egActivateIndicatorShadow"      format="boolean"/>
     <attr name="egIndicatorShadowStrength"      format="dimension"/>
     <attr name="egIndicatorShadowColor"         format="color"/>
     <attr name="egIndicatorTextUnit"            format="string"/>
-    <attr name="egShowStandardValue"            format="boolean"/>
-    <attr name="egXAxisStroke"                  format="dimension"/>
     <attr name="egShowLegendBeneathIndicator"   format="boolean"/>
     <attr name="egUseDynamicScaling"            format="boolean"/>
     <attr name="egScalingFactor"                format="float"/>
+    <attr name="egMaxXZoom"                     format="float"/>
+    <attr name="egMaxYZoom"                     format="float"/>
