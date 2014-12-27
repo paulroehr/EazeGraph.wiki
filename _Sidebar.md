@@ -1,0 +1,3 @@
+- Home
+- Normal Version
+- Lightweight Version
