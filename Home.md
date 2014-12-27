@@ -1,4 +1,4 @@
-# Available attributes for normal version
+# Available attributes 
 
 ### Every Chart:
     <attr name="egAnimationTime"  format="integer"/>
