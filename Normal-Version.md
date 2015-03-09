@@ -10,6 +10,7 @@
 
 ### Bar Charts
 ```XML
+    <attr name="egShowValues"         format="boolean"/>
     <attr name="egBarWidth"           format="dimension" />
     <attr name="egBarMargin"          format="dimension" />
     <attr name="egFixedBarWidth"      format="boolean"/>
@@ -19,12 +20,16 @@
 
 ### Bar Chart
 ```XML
-    <attr name="egShowValues" format="boolean"/>
+```
+
+### Vertical Bar Chart
+```XML
+    <attr name="egUseMaximumValue"  format="boolean"/>
+    <attr name="egMaximumValue"     format="float"/>
 ```
 
 ### Stacked Bar Chart
 ```XML
-    <attr name="egDrawValues"          format="boolean" />
     <attr name="egBarTextSize"         format="dimension" />
     <attr name="egShowSeparators"      format="boolean"/>
     <attr name="egSeparatorWidth"      format="dimension"/>
